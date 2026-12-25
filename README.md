@@ -4,7 +4,7 @@ Websites I've designed and built with WordPress. Concept projects are for fictio
 
 ## ETS Instalacije (client website)
 
-![ETS Instalacije website](ets.jpg)
+![ETS Instalacije website](ETS-01-cover.jpg)
 
 A website for a plumbing, heating and cooling company in Slovenia. It presents the services and past projects in Slovene and English, and visitors can send an enquiry from any of the main pages.
 
@@ -14,7 +14,7 @@ A website for a plumbing, heating and cooling company in Slovenia. It presents t
 
 ## Lucky Tomato (concept project)
 
-![Lucky Tomato website](lucky-tomato.jpg)
+![Lucky Tomato website](LuckyTomato-01-cover.jpg)
 
 A website for a fictional pizza and pasta restaurant in Bristol. Guests can read the full menu, request a table online and send an enquiry for a larger group.
 
@@ -24,7 +24,7 @@ A website for a fictional pizza and pasta restaurant in Bristol. Guests can read
 
 ## Studio RAZ (concept project)
 
-![Studio RAZ website](studio-raz.jpg)
+![Studio RAZ website](RAZ-01-cover.jpg)
 
 A website for a fictional architecture studio in Ljubljana. It presents five residential projects and explains how the studio works, with an enquiry form for people planning a house or renovation.
 
